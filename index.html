@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Atelier Noire is a fashion storefront with editorial visuals, minimalist navigation, and curated collections."
+    />
+    <title>Atelier Noire | New Collection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="menu-toggle" href="#collections" aria-label="Open collections menu">
+        <span></span>
+        <span></span>
+      </a>
+      <a class="brand" href="#top" aria-label="Atelier Noire home">ATELIER NOIRE</a>
+      <nav class="utility-nav" aria-label="Account and shopping links">
+        <a href="#search">Search</a>
+        <a href="#editorial">Editorial</a>
+        <a href="#bag">Bag (0)</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Spring / Summer 2026</p>
+          <h1 id="hero-title">Quiet silhouettes. Sharp essentials.</h1>
+          <p>
+            A refined ready-to-wear edit built around linen tailoring, fluid dresses,
+            structured denim, and monochrome accessories.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#new-in">Shop new in</a>
+            <a class="button button-light" href="#lookbook">View lookbook</a>
+          </div>
+        </div>
+        <div class="hero-image" role="img" aria-label="Model wearing a minimal cream suit"></div>
+      </section>
+
+      <section class="category-strip" id="collections" aria-label="Shop by category">
+        <a href="#new-in">Woman</a>
+        <a href="#new-in">Man</a>
+        <a href="#new-in">Studio</a>
+        <a href="#new-in">Shoes</a>
+        <a href="#new-in">Accessories</a>
+        <a href="#new-in">Sale</a>
+      </section>
+
+      <section class="editorial-panel" id="editorial" aria-labelledby="editorial-title">
+        <div>
+          <p class="eyebrow">Campaign</p>
+          <h2 id="editorial-title">The city edit</h2>
+        </div>
+        <p>
+          Layer airy neutrals with precise black accents for a wardrobe that moves
+          from morning meetings to late dinners.
+        </p>
+      </section>
+
+      <section class="product-section" id="new-in" aria-labelledby="new-in-title">
+        <div class="section-heading">
+          <p class="eyebrow">Just arrived</p>
+          <h2 id="new-in-title">New collection</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card large-card">
+            <div class="product-image image-one"></div>
+            <div class="product-info">
+              <h3>Oversized Linen Blazer</h3>
+              <p>$129.00</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-two"></div>
+            <div class="product-info">
+              <h3>Fluid Satin Dress</h3>
+              <p>$89.90</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-three"></div>
+            <div class="product-info">
+              <h3>Wide-Leg Denim</h3>
+              <p>$69.90</p>
+            </div>
+          </article>
+          <article class="product-card tall-card">
+            <div class="product-image image-four"></div>
+            <div class="product-info">
+              <h3>Leather Slingback</h3>
+              <p>$119.00</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image image-five"></div>
+            <div class="product-info">
+              <h3>Minimal Crossbody Bag</h3>
+              <p>$79.90</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+        <div class="lookbook-image"></div>
+        <div class="lookbook-copy">
+          <p class="eyebrow">Lookbook</p>
+          <h2 id="lookbook-title">Monochrome movement</h2>
+          <p>
+            Discover a clean visual story with full-bleed imagery, restrained
+            typography, and direct shopping cues for a premium fashion experience.
+          </p>
+          <a class="text-link" href="#new-in">Explore the edit</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <form class="newsletter" aria-label="Newsletter signup">
+        <label for="email">Join the list for private previews</label>
+        <div>
+          <input id="email" type="email" placeholder="Email address" />
+          <button type="submit">Subscribe</button>
+        </div>
+      </form>
+      <div class="footer-links">
+        <a href="#">Help</a>
+        <a href="#">Shipping</a>
+        <a href="#">Stores</a>
+        <a href="#">Privacy</a>
+      </div>
+    </footer>
+  </body>
+</html>
